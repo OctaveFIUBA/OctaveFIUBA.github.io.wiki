@@ -15,7 +15,7 @@ Cada intervalo de tiempo, da un paso de modulo 1 en una dirección arbitraria (d
 
 4. Gotta catch 'em all
 Un entrenador dispone de 4 pokebolas libres; en una ruta dada, aparecen 15 pokémon de tipo volador, 18 tipo fuego y 9 tipo agua.
-Si en cada pokebola entra solo un pokémon, y se considera que todos los pokémon poseen la misma posibilidad de ser atrapados, halle la probabilidad de atrapar:
+Si en cada pokebola entra solo un pokémon, halle la probabilidad de atrapar:
   - 3 tipo fuego y 1 tipo volador
   - 4 tipo volador
   - al menos uno de cada tipo

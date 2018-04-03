@@ -25,5 +25,5 @@ Si en cada pokebola entra solo un pokémon, halle la probabilidad de atrapar:
   - más voladores que fuego
   - al menos uno de cada tipo
 
-*Ayuda:* Calcule todas las combinaciones posibles, y filtre los casos favorables, luego calcule la probabilidad como casos favorables sobre totales.
-Para o
+*Ayuda:* Calcule todas las combinaciones posibles, y filtre los casos favorables, luego calcule la probabilidad como casos favorables sobre totales. Puede usar perms(1:N) y filtrar.
+Otra opción es simular muchas tiradas distintas. Para esto use un for con randperm(N,4)
